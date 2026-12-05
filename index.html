@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Elio Costa — International Sales Communicator and client relationship professional." />
+  <meta name="theme-color" content="#08090b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Elio Costa | International Sales Communicator" />
+  <meta property="og:description" content="Full-cycle sales professional: client acquisition, consultative selling and long-term client relationships." />
+  <meta property="og:image" content="https://elio-design.github.io/portfolio/assets/profile.jpg" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <noscript><style>.reveal,.reveal-item,.reveal-section>*{opacity:1!important;transform:none!important}</style></noscript>
   <title>Elio Costa | International Sales Communicator</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,22 +20,24 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="page-loader" aria-hidden="true"><span></span></div>
   <div class="scroll-progress" aria-hidden="true"></div>
   <header class="site-header">
     <nav class="nav container">
       <a class="brand" href="#home">EC<span>.</span></a>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links">
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section id="home" class="hero container">
       <div class="hero-copy reveal reveal-up">
         <div class="eyebrow"><span></span> International Sales & Client Communication</div>
@@ -48,7 +59,7 @@
       <div class="hero-visual reveal reveal-scale" data-parallax>
         <div class="portrait-frame">
           <div class="portrait-glow"></div>
-          <img src="assets/profile.jpg" alt="Portrait of Elio Costa" />
+          <img src="assets/profile.jpg" alt="Portrait of Elio Costa" fetchpriority="high" decoding="async" />
           <div class="portrait-tag">ELIO COSTA</div>
         </div>
         <div class="floating-card card-one"><span>01</span><b>Client<br>Acquisition</b></div>
@@ -63,8 +74,9 @@
         <div>
           <p>
             If you're visiting my profile to understand what I do, here's a little about me. I work across the full sales cycle, helping businesses find the right solutions for their needs and turn conversations into successful projects and long-term client relationships.
-
-Currently, I'm an International Sales Specialist at ScaleUp Ads Agency, where I work directly with international clients, understand their business goals, recommend suitable solutions, negotiate deals and coordinate with internal teams to ensure smooth project execution and delivery.
+          </p>
+          <p>
+            Currently, I'm an International Sales Specialist at ScaleUp Ads Agency, where I work directly with international clients, understand their business goals, recommend suitable solutions, negotiate deals and coordinate with internal teams to ensure smooth project execution and delivery.
           </p>
           <p>
             My approach combines clear communication, relationship management, structured follow-up,
@@ -90,7 +102,10 @@ Currently, I'm an International Sales Specialist at ScaleUp Ads Agency, where I 
               <div class="job-top">
                 <div>
                   <h3>International Sales Specialist</h3>
-                  <p class="company">ScaleUp Ads Agency | Digital Services & Business Solutions</p>
+                  <div class="company-row">
+                <span class="company-logo" data-initials="SA"><img src="assets/logos/scaleup-ads.png" alt="" width="52" height="52" loading="lazy" decoding="async"></span>
+                <p class="company"><strong>ScaleUp Ads Agency</strong><small>Digital Services &amp; Business Solutions</small></p>
+              </div>
                 </div>
                 <span class="job-index">01</span>
               </div>
@@ -103,12 +118,15 @@ Currently, I'm an International Sales Specialist at ScaleUp Ads Agency, where I 
           </article>
           
           <article class="job featured reveal-item">
-            <div class="job-date">FEB 2026 — Oct 2026</div>
+            <div class="job-date">Feb 2026 — Oct 2026</div>
             <div class="job-content">
               <div class="job-top">
                 <div>
                   <h3>International Sales Communicator</h3>
-                  <p class="company">Sparktech Agency · Marketplace Sales</p>
+                  <div class="company-row">
+                <span class="company-logo" data-initials="SP"><img src="assets/logos/sparktech.png" alt="" width="52" height="52" loading="lazy" decoding="async"></span>
+                <p class="company"><strong>Sparktech Agency</strong><small>Marketplace Sales</small></p>
+              </div>
                 </div>
                 <span class="job-index">02</span>
               </div>
@@ -123,12 +141,15 @@ Currently, I'm an International Sales Specialist at ScaleUp Ads Agency, where I 
           </article>
 
           <article class="job reveal-item">
-            <div class="job-date">AUG 2025 — JAN 2026</div>
+            <div class="job-date">Aug 2025 — Jan 2026</div>
             <div class="job-content">
               <div class="job-top">
                 <div>
                   <h3>Telesales Agent — US Process</h3>
-                  <p class="company">Skytech Global · Night Shift</p>
+                  <div class="company-row">
+                <span class="company-logo" data-initials="SG"><img src="assets/logos/skytech-global.png" alt="" width="52" height="52" loading="lazy" decoding="async"></span>
+                <p class="company"><strong>Skytech Global</strong><small>Night Shift</small></p>
+              </div>
                 </div>
                 <span class="job-index">03</span>
               </div>
@@ -141,12 +162,15 @@ Currently, I'm an International Sales Specialist at ScaleUp Ads Agency, where I 
           </article>
 
           <article class="job reveal-item">
-            <div class="job-date">NOV 2023 — DEC 2024</div>
+            <div class="job-date">Nov 2023 — Dec 2024</div>
             <div class="job-content">
               <div class="job-top">
                 <div>
                   <h3>Data Entry Operator</h3>
-                  <p class="company">IIML — Intelligent Image Management Limited</p>
+                  <div class="company-row">
+                <span class="company-logo" data-initials="II"><img src="assets/logos/iiml.png" alt="" width="52" height="52" loading="lazy" decoding="async"></span>
+                <p class="company"><strong>IIML</strong><small>Intelligent Image Management Limited</small></p>
+              </div>
                 </div>
                 <span class="job-index">04</span>
               </div>
@@ -186,7 +210,7 @@ Currently, I'm an International Sales Specialist at ScaleUp Ads Agency, where I 
       </div>
     </section>
 
-    <section class="section capabilities reveal-section">
+    <section id="skills" class="section capabilities reveal-section">
       <div class="container">
         <div class="section-label">04 / CAPABILITIES</div>
         <div class="cap-grid">
@@ -227,6 +251,7 @@ Currently, I'm an International Sales Specialist at ScaleUp Ads Agency, where I 
   <footer class="footer container">
     <span>© 2026 Elio Costa</span>
     <span>International Sales · Client Communication</span>
+    <a class="to-top" href="#home">Back to top ↑</a>
   </footer>
 
   <script src="script.js"></script>
